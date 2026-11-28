@@ -2,6 +2,11 @@
 
 Dieses Repository enthält die Unterlagen und Ausarbeitungen zum Abschlussprojekt **„Der Fall: die Rückgabe im Online-Shop“** aus dem Modul **Grundlagen** (Developer Akademie).
 
+> [!IMPORTANT]
+> **Selbst entwickeltes Auswertungstool – Live-Demo & Quellcode:**
+> - **Live-Anwendung:** [Auswertungstool öffnen (developerakademie.net)](https://arnesto-arnesto.developerakademie.net/Auswertungstool/index.html)
+> - **GitHub-Repository:** [github.com/Arnesto-maker/Auswertungstool](https://github.com/Arnesto-maker/Auswertungstool)
+
 ## Projektbeschreibung
 
 Ausgangspunkt ist ein kleiner Online-Shop für Küchenzubehör. Anhand von vier dokumentierten Gesprächen mit den Beteiligten soll der bestehende Rückgabeprozess analysiert, visualisiert, kalkuliert und bewertet werden:
@@ -30,7 +35,10 @@ Laut Aufgabenstellung entstehen auf Basis der Fallbeschreibung vier zentrale Erg
 
 ## Automatisierte Auswertung (Auswertungstool)
 
-Diese Versionen werden automatisch durch ein selbst entwickeltes Auswertungstool angefertigt. Das Tool wird nach Abschluss der vollständigen Tests ebenfalls auf GitHub veröffentlicht und kann bei Bedarf gerne direkt mitgeschickt werden (an: Tutor Dev).
+Diese Versionen werden automatisch durch ein selbst entwickeltes Auswertungstool angefertigt. Das Tool ist sowohl direkt online nutzbar als auch auf GitHub verfügbar und kann bei Bedarf gerne direkt mitgeschickt werden (an: Tutor Dev):
+
+- **Live-Demo:** [https://arnesto-arnesto.developerakademie.net/Auswertungstool/index.html](https://arnesto-arnesto.developerakademie.net/Auswertungstool/index.html)
+- **GitHub-Repository:** [https://github.com/Arnesto-maker/Auswertungstool](https://github.com/Arnesto-maker/Auswertungstool)
 
 ## Hinweis
 
