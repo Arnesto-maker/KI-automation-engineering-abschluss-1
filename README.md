@@ -35,7 +35,7 @@ Laut Aufgabenstellung entstehen auf Basis der Fallbeschreibung vier zentrale Erg
 
 ## Automatisierte Auswertung (Auswertungstool)
 
-Diese Versionen werden automatisch durch ein selbst entwickeltes Auswertungstool angefertigt. Das Tool ist sowohl direkt online nutzbar als auch auf GitHub verfügbar und kann bei Bedarf gerne direkt mitgeschickt werden (an: Tutor Dev):
+Diese Version werden automatisch durch ein selbst entwickeltes Auswertungstool angefertigt. Das Tool ist sowohl direkt online nutzbar als auch auf GitHub verfügbar und kann bei Bedarf gerne direkt mitgeschickt werden (an: Tutor Dev):
 
 - **Live-Demo:** [https://arnesto-arnesto.developerakademie.net/Auswertungstool/index.html](https://arnesto-arnesto.developerakademie.net/Auswertungstool/index.html)
 - **GitHub-Repository:** [https://github.com/Arnesto-maker/Auswertungstool](https://github.com/Arnesto-maker/Auswertungstool)
